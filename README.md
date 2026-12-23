@@ -1,6 +1,6 @@
 # Hi, I'm Dhruv Singh Rajput 👋
 
-### MS Data Science & Management | IIT Ropar × IIM Amritsar
+### MS Data Science & Management | IIT Ropar × IIM Amritsar 🎓 
 
 I'm a technology and data enthusiast with an academic background in Computer Science Engineering (AI & ML) and currently pursuing **MS in Data Science & Management** at IIT Ropar and IIM Amritsar.
 
